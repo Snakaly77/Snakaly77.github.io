@@ -2,11 +2,57 @@
 <html lang="pl">
 <head>
     <meta charset="UTF-8">
-    <title>Moja Wizytówka</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moja Wizytówka - Portfolio</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header><h1>Moja Wizytówka - Portfolio</h1></header>
-    <main>Moja wizytówka...</main>
+
+    <header>
+        <div class="header-container">
+            <h1>Jan Kowalski</h1>
+            <h2>Młodszy Programista / Student IT</h2>
+            <nav>
+                <a href="#o-mnie">O mnie</a>
+                <a href="#umiejetnosci">Umiejętności</a>
+                <a href="#projekty">Projekty</a>
+                <a href="#kontakt">Kontakt</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="o-mnie">
+            <h3>O mnie</h3>
+            <p>Cześć! Jestem pasjonatem technologii i programowania. Obecnie rozwijam swoje umiejętności w zakresie tworzenia stron internetowych i aplikacji. W wolnym czasie interesuję się nowinkami ze świata IT oraz grami wideo. Zawsze chętnie podejmuję nowe wyzwania i uczę się nowych technologii.</p>
+        </section>
+
+        <section id="umiejetnosci">
+            <h3>Moje umiejętności</h3>
+            <ul>
+                <li>HTML5 & CSS3</li>
+                <li>Podstawy JavaScript</li>
+                <li>System kontroli wersji Git & GitHub</li>
+                <li>Visual Studio Code</li>
+                <li>Rozwiązywanie problemów i praca w zespole</li>
+            </ul>
+        </section>
+
+        <section id="projekty">
+            <h3>Moje projekty</h3>
+            <div class="project-card">
+                <h4>Wizytówka Online (Ten projekt!)</h4>
+                <p>Moja osobista strona domowa zbudowana od podstaw z wykorzystaniem HTML i CSS, hostowana za pomocą GitHub Pages. Projekt realizowany w ramach laboratorium z wykorzystaniem tzw. Feature Branch Workflow w systemie Git.</p>
+            </div>
+            </section>
+    </main>
+
+    <footer id="kontakt">
+        <h3>Skontaktuj się ze mną</h3>
+        <p>Email: <a href="mailto:twoj.email@przyklad.pl">twoj.email@przyklad.pl</a></p>
+        <p>GitHub: <a href="https://github.com/twoja-nazwa-uzytkownika" target="_blank">github.com/twoja-nazwa-uzytkownika</a></p>
+        <p>&copy; 2026 Jan Kowalski. Wszelkie prawa zastrzeżone.</p>
+    </footer>
+
 </body>
 </html>
